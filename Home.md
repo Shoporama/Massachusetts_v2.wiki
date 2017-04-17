@@ -149,7 +149,7 @@ produktlisterne, hvor begge optræder på produktsiden. Adskilt af en tynd streg
 Begrænser du antallet på din kategorioversigt (under tema-fanen) kommer der paginering
 på siderne.
 
-##Hovednavigation
+## Hovednavigation
 
 Hovednavigationen i temaet skal navngives ‘Topmenu’. Den kan indeholde hvad du vil, men
 prøv at begrænse antallet af menupunkter. Konstruerer man en undermenu vil denne blive
